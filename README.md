@@ -69,7 +69,3 @@ y_pred = w * x + b     # correct
 - [ ] Use `torch.nn.Linear`
 - [ ] Add noise to the data
 - [ ] Try a gene expression or clinical dataset
-
-## 📄 License
-
-MIT
