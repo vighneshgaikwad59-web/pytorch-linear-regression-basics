@@ -64,8 +64,3 @@ y_pred = w * x + b     # correct
 3. Remove `w.grad.zero_()`. Why does training break?
 4. Replace the manual update with `torch.optim.SGD`.
 
-## 🗺️ Next steps
-
-- [ ] Use `torch.nn.Linear`
-- [ ] Add noise to the data
-- [ ] Try a gene expression or clinical dataset
